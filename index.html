@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="This is MyPortfolio — Engineering student portfolio showcasing academic projects, technical skills, and learning journey." />
+  <title>Mohammed | Student Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>My Portfolio<span class="logo-bracket"> /&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-particles" id="hero-particles"></div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello</p>
+      <h1 class="hero-name">This is MyPortfolio</h1>
+      <div class="hero-subtitle-wrapper">
+        <span class="hero-subtitle-prefix">An&nbsp;</span>
+        <span class="hero-typed" id="typed-text"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-description">
+        Engineering student passionate about building real-world solutions through code, circuits, and creativity.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fa-solid fa-rocket"></i> View Projects
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fa-solid fa-envelope"></i> Contact Me
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="mouse-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="section-title fade-in">
+        <span class="title-number">01.</span> About Me
+      </h2>
+      <div class="about-grid fade-in">
+        <div class="about-image-wrapper">
+          <div class="about-image-border">
+            <div class="about-image-placeholder">
+              <i class="fa-solid fa-user-graduate"></i>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>
+            I'm a <strong>B.Tech Engineering Student</strong> with a deep passion for technology
+            and problem-solving. Currently pursuing my degree, I'm focused on building a strong
+            foundation in computer science while actively working on hands-on projects that
+            bridge the gap between theory and real-world applications.
+          </p>
+          <p>
+            My journey began with curiosity about how software powers the world around us — from
+            mobile apps to embedded systems. Since then, I've explored web development, data
+            structures, algorithms, and have started diving into machine learning and cloud
+            computing.
+          </p>
+          <p>
+            I'm always eager to learn, collaborate, and take on challenges. Whether it's a
+            hackathon, a college tech fest, or an open-source contribution, I love being part
+            of the engineering community and growing every day.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-number">15+</span>
+              <span class="highlight-label">Projects Built</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-number">3</span>
+              <span class="highlight-label">Hackathons</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-number">500+</span>
+              <span class="highlight-label">DSA Problems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS ═══════════════ -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <h2 class="section-title fade-in">
+        <span class="title-number">02.</span> Skills & Technologies
+      </h2>
+      <p class="section-subtitle fade-in">Technologies I'm learning and building with</p>
+      <div class="skills-grid fade-in">
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+          <h3>HTML5</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="85"></div>
+          </div>
+          <span class="skill-percent">85%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+          <h3>CSS3</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="80"></div>
+          </div>
+          <span class="skill-percent">80%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+          <h3>JavaScript</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="70"></div>
+          </div>
+          <span class="skill-percent">70%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+          <h3>Python</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="75"></div>
+          </div>
+          <span class="skill-percent">75%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
+          <h3>Java</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="70"></div>
+          </div>
+          <span class="skill-percent">70%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-c"></i></div>
+          <h3>C / C++</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="75"></div>
+          </div>
+          <span class="skill-percent">75%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+          <h3>Git & GitHub</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="70"></div>
+          </div>
+          <span class="skill-percent">70%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+          <h3>MySQL</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="65"></div>
+          </div>
+          <span class="skill-percent">65%</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <h2 class="section-title fade-in">
+        <span class="title-number">03.</span> Academic Projects
+      </h2>
+      <p class="section-subtitle fade-in">Projects I've built during my engineering journey</p>
+      <div class="projects-grid fade-in">
+
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-image-placeholder">
+              <i class="fa-solid fa-cloud-sun-rain"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" target="_blank" aria-label="Live Demo"><i
+                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Weather App</h3>
+            <p class="project-description">
+              A Python-based weather application that fetches real-time data from OpenWeatherMap API with a clean UI.
+              Built as a mini-project during 3rd semester.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>API</span>
+              <span>HTML/CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-image-placeholder">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" target="_blank" aria-label="Live Demo"><i
+                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Student Management System</h3>
+            <p class="project-description">
+              A CRUD-based student management system with login authentication, grade tracking,
+              and report generation. College DBMS course project.
+            </p>
+            <div class="project-tech">
+              <span>Java</span>
+              <span>MySQL</span>
+              <span>JDBC</span>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="project-card">
+          <div class="project-image">
+            <div class="project-image-placeholder">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" target="_blank" aria-label="Live Demo"><i
+                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Portfolio Website</h3>
+            <p class="project-description">
+              This very website! A responsive personal portfolio built with vanilla HTML, CSS,
+              and JavaScript to showcase my engineering journey and projects.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ EDUCATION ═══════════════ -->
+  <section class="section education" id="education">
+    <div class="container">
+      <h2 class="section-title fade-in">
+        <span class="title-number">04.</span> Education
+      </h2>
+      <p class="section-subtitle fade-in">My academic journey</p>
+      <div class="education-timeline fade-in">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2023 — Present</span>
+            <h3>B.Tech in Computer Science & Engineering</h3>
+            <p class="timeline-institution"><i class="fa-solid fa-university"></i> JNTUH</p>
+            <p class="timeline-detail">CGPA: 8.5 / 10 &bull; Relevant coursework: DSA, DBMS, OS, Computer Networks, Web
+              Development</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2021 — 2023</span>
+            <h3>Higher Secondary (XII) — MPC</h3>
+            <p class="timeline-institution"><i class="fa-solid fa-school"></i> SR COLLEGE</p>
+            <p class="timeline-detail">Percentage: 90% &bull; Maths, Physics, Chemistry</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2021</span>
+            <h3>Secondary (X)</h3>
+            <p class="timeline-institution"><i class="fa-solid fa-school"></i> SR Prime</p>
+            <p class="timeline-detail">Percentage: 92%</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title fade-in">
+        <span class="title-number">05.</span> Get In Touch
+      </h2>
+      <p class="section-subtitle fade-in">Open to internships, collaborations, and freelance opportunities</p>
+      <div class="contact-grid fade-in">
+
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:portfolio@gmail.com">portfolio@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h4>Location</h4>
+              <p>India</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+1234567890">1234567890</a>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i
+                class="fa-brands fa-linkedin"></i></a>
+            <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i
+                class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://codepen.io" target="_blank" aria-label="CodePen"><i class="fa-brands fa-codepen"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <input type="text" id="form-name" name="name" placeholder=" " required />
+            <label for="form-name">Your Name</label>
+            <span class="form-error" id="name-error"></span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="form-email" name="email" placeholder=" " required />
+            <label for="form-email">Your Email</label>
+            <span class="form-error" id="email-error"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="form-message" name="message" rows="5" placeholder=" " required></textarea>
+            <label for="form-message">Your Message</label>
+            <span class="form-error" id="message-error"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loading" style="display:none;"><i class="fa-solid fa-spinner fa-spin"></i> Sending…</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#home" class="footer-logo">
+        <span class="logo-bracket">&lt;</span>Press to slide up<span class="logo-bracket"> /&gt;</span>
+      </a>
+      <div class="footer-socials">
+        <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+      <p class="footer-text">&copy; 2026 Me All rights reserved.</p>
+      <p class="footer-subtext">Designed &amp; Built with <span class="heart">&hearts;</span> by Me</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
